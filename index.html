@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<!--
+File: index.html
+GUI Assignment: Creating an Interactive Dynamic Table
+Brandon Bui, UMass Lowell Computer Science, bbui1@cs.uml.edu
+Copyright (c) 2025 by Brandon. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+updated by BB on November 26, 2025 at 10:42 PM
+Webpage Purpose: Elevates our dynamic multiplicaiton table using jQuery plugins and ui to handle errors, implement a slide for input, and allows for the creation of multiple tabs with tables.
+-->
+
+<html>
+<head>
+    <title>Dynamic Multiplication Table</title>
+    <link rel = "stylesheet" type="text/css" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.20.0/dist/jquery.validate.min.js"></script>
+</head>
+<body id = "body">
+<div class = "header">
+    <h1 id = "heading"> Dynamic Multiplication Table </h1>
+</div>
+
+<div class = "container">
+    <h3>Please enter the table ranges</h3>
+    <form id = "dynamicMultiplicationForm" method = "post" name = "tableParameters"> 
+        <div>   
+            <label> Minimum Column Value: </label>
+            <input type = "number" name = "minColumn" id = "minColumn">
+        </div>
+        <br>
+        <div>
+            <label> Maximum Column Value: </label>
+            <input type = "number" name = "maxColumn" id = "maxColumn">
+        </div>
+        <br>
+        <div>
+            <label> Minimum Row Value: </label>
+            <input type = "number" name = "minRow" id = "minRow">
+        </div>
+        <br>
+        <div>
+            <label> Maximum Row Value: </label>
+            <input type = "number" name = "maxRow" id = "maxRow">
+        </div>
+        <br>
+        <button id = "button" type = "submit" disabled>Regenerate Table</button>
+    </form>
+</div>
+
+<div class = "container-table"></div>
+<script src = "js/main.js"></script>
+</body>
+</html>
